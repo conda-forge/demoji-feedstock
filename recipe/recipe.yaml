@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "2.0.0"
+  version: "2.1.0"
   python_check_max: "3.14"
 
 package:
@@ -12,7 +12,7 @@ package:
 source:
   # pypi does not include tests
   url: https://github.com/bsolomon1124/demoji/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 626eeaedbea9c17e2de1e094e8aeb3eb80ace4138c10d8f32872b1c4fb064ad6
+  sha256: bc1c725483e5cecb37d27d3793b6b419c39dd2d8b0f61830f9f52e9744323bb8
 
 build:
   number: 0
